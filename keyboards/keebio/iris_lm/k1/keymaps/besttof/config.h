@@ -1,6 +1,6 @@
 #pragma once
 
-#define TAPPING_TERM 220
+#define TAPPING_TERM 195
 #define TAPPING_TERM_PER_KEY
 #define COMBO_TERM 40
 
