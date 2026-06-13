@@ -3,6 +3,7 @@
 #include "keycodes.h"
 #include "keymap_us.h"
 #include "modifiers.h"
+#include "quantum_keycodes.h"
 #include "rgb_matrix.h"
 #include QMK_KEYBOARD_H
 
@@ -39,13 +40,13 @@ enum custom_keycodes {
 #define HM_D   LSFT_T(KC_D)
 #define HM_F   LGUI_T(KC_F)
 #define HM_A   LCTL_T(KC_A)
-#define HM_G   MEH_T(KC_G)
+#define HM_G   HYPR_T(KC_G)
 
 #define HM_L    RALT_T(KC_L)
 #define HM_K    RSFT_T(KC_K)
 #define HM_J    RGUI_T(KC_J)
 #define HM_SCLN RCTL_T(KC_SCLN)
-#define HM_H    MEH_T(KC_H)
+#define HM_H    HYPR_T(KC_H)
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
@@ -69,7 +70,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //├────────┼────────┼────────┼────────┼────────┼────────┤                          ├────────┼────────┼────────┼────────┼────────┼────────┤
      _______, KC_F11,  KC_F12,  _______, _______, _______,                            IN_BRC,  IN_PRN,  IN_CBR,  IN_ABK,  _______, _______,
   //├────────┼────────┼────────┼────────┼────────┼────────┤                          ├────────┼────────┼────────┼────────┼────────┼────────┤
-     _______, _______, KC_LALT, KC_LSFT, KC_LGUI, KC_MEH,                             KC_LBRC, KC_RBRC, KC_LCBR, KC_RCBR, _______, _______,
+     _______, _______, KC_LALT, KC_LSFT, KC_LGUI, KC_HYPR,                            KC_LBRC, KC_RBRC, KC_LCBR, KC_RCBR, _______, _______,
   //├────────┼────────┼────────┼────────┼────────┼────────┼────────┐        ┌────────┼────────┼────────┼────────┼────────┼────────┼────────┤
      ARWPTR,  _______, _______, _______, KC_LCTL, _______, _______,          _______, KC_LPRN, KC_RPRN, KC_LT,   KC_GT,   _______, ARWLMDA,
   //└────────┴────────┴────────┴───┬────┴───┬────┴───┬────┴───┬────┘        └───┬────┴───┬────┴───┬────┴───┬────┴────────┴────────┴────────┘
