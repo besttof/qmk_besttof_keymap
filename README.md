@@ -2,6 +2,7 @@
 
 ```sh
 $ qmk compile -kb keebio/iris_lm/k1 -km besttof
+$ qmk compile -kb zsa/voyager -km besttof
 ```
 
 # QMK Userspace
