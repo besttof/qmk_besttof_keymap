@@ -1,16 +1,5 @@
 #include "besttof.h"
 
-// TAPPING TERMS
-uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
-    uint8_t mod = mod_config(QK_MOD_TAP_GET_MODS(keycode));
-
-    if ((mod & MOD_RCTL) != 0 || (mod & MOD_LCTL) != 0) {
-        return TAPPING_TERM + 50;
-    }
-
-    return TAPPING_TERM;
-}
-
 // FLOW TAP make shifts in CamelCaseWords work
 uint16_t get_flow_tap_term(uint16_t keycode, keyrecord_t *record, uint16_t prev_keycode) {
     if (is_flow_tap_key(keycode) && is_flow_tap_key(prev_keycode)) {
