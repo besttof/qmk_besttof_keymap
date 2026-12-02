@@ -4,7 +4,6 @@
 #define TAPPING_TERM_PER_KEY
 #define COMBO_TERM 50
 
-#define CHORDAL_HOLD
 #define PERMISSIVE_HOLD
 // To prevent accidental mod taps when typing, I think this means there needs to
 // be a 120ms pause before triggering mods
