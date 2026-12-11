@@ -4,9 +4,10 @@
 #define TAPPING_TERM_PER_KEY
 #define COMBO_TERM 50
 
+// Disable CHORDAL_HOLD for now, it frequently conflicts when typing CamelCaseWords
+// #define CHORDAL_HOLD
 #define PERMISSIVE_HOLD
-// To prevent accidental mod taps when typing, I think this means there needs to
-// be a 120ms pause before triggering mods
+// To prevent accidental mod taps when typing
 #define FLOW_TAP_TERM 100 // https://docs.qmk.fm/tap_hold#flow-tap
 // Trigger mod keys as mod before deciding if it should be a tap, useful for modifier + mouse
 // But I think it triggers a mod in some cases that don't expect it (like games)
